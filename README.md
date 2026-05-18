@@ -21,7 +21,7 @@ To follow along with me I recommend a Linux client and a Linux server. I'll be r
 
 - Ubuntu 24.04 Server
 - Centos 10 Stream (Server with GUI)
-- Fedora Workstation 41
+- Fedora Workstation 43
 
 I'll also have physical systems and cloud-based Linux systems at the ready.
 
