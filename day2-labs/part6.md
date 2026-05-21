@@ -170,6 +170,8 @@ Using SSH by itself is much more secure than older alternatives such as Telnet. 
 
 	Save and close the file.
 
+	> Note: consider checking your configs with `sshd -t`
+
 	Then, restart the sshd service:
 
 	`systemctl restart sshd`
